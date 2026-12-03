@@ -10,7 +10,7 @@ mejores puntuaciones.
 Integrantes del equipo:
 - Garcia Ojeda Nahomy
 - Miranda Carrillo Camila
-- Urias Arámbula Hanna Kamylah
+- Urias Arambula Hanna Kamylah
 - Valdez Morales Dayra
 
 Instrucciones para ejecutar el juego:
