@@ -1,7 +1,7 @@
 Nombre del proyecto: SPACE INVADERS
 
 Descripción del juego: Utilizando la nostalgia y el amor por clásico y tradicional juego
-Space Invaders, decidimos crear con C-C++ junto con la librería Raylib un juego que fuera
+Space Invaders, decidimos crear con C/C++ junto con la librería Raylib un juego que fuera
 divertido para todo tipo de usuarios. Este Space Invaders remasterizado incorpora modo de 
 1 y 2 jugadores, 5 tipos de enemigos con comportamientos únicos y un sistema dinámico de 
 4 power-ips de disparo. Además, como todo juego tradicional, guarda un registro de las
